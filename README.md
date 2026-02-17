@@ -23,15 +23,3 @@ Publicado en GitHub Pages
 - GitHub Pages (Deployment)
 
 ---
-
-## Instalación Local
-
-Clonar el repositorio:
-
-```bash
-git clone https://github.com/Haroldbg16/universo-flores-amarillas.git
-
-👨‍💻 Autor
-
-Harold BG
-GitHub: https://github.com/Haroldbg16
